@@ -1,7 +1,8 @@
 ---
-layout: page
+layout: redirect
 title: Accessibilité
 permalink: accessibilite.html
+redirect_to: https://cours-web.ch/a11y/
 ---
 
 ## Support de cours Accessibilité
