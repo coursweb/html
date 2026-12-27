@@ -19,6 +19,6 @@ Mark Boulton: *Designing for the Web*
 [http://designingfortheweb.co.uk/](http://designingfortheweb.co.uk/)
 
 Ressource collaborative: *Web Standards Curriculum*   
-[https://www.w3.org/community/webed/wiki/Main_Page](https://www.w3.org/community/webed/wiki/Main_Page)
+[Apprendre le développement web](https://developer.mozilla.org/fr/docs/Learn_web_development)
 
 
